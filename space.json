@@ -1,0 +1,10 @@
+{
+  "description": "Landing page for VibeUI, an open-source native studio for iOS developers, designers and UI/UX people to create palettes, measure colors and export code.",
+  "entry": "index.html",
+  "managedCronJobs": [],
+  "name": "VibeUI",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "vibeui-landing-page",
+  "version": "1.0"
+}
